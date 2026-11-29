@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link, Navigate, useNavigate } from "react-router-dom";
 import { registerLandlord } from "../api/auth";
 import { useAuth } from "../context/AuthContext";
+import PasswordField from "../components/PasswordField";
 
 function RegisterPage() {
   const { isAuthenticated, saveToken } = useAuth();
@@ -87,12 +88,12 @@ function RegisterPage() {
         />
 
         <label htmlFor="password">Password</label>
-        <input
+        <PasswordField
           id="password"
           name="password"
-          type="password"
           value={form.password}
           onChange={handleChange}
+          autoComplete="new-password"
           required
         />
 
