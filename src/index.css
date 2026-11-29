@@ -641,3 +641,30 @@ p.card-row__title {
     flex: 1;
   }
 }
+
+/* ---------- Password field with show/hide toggle ---------- */
+.password-field {
+  position: relative;
+}
+
+.password-field input {
+  padding-right: 4.5rem; /* room for the button so long passwords don't run under it */
+}
+
+.password-field__toggle {
+  position: absolute;
+  top: 50%;
+  right: 6px;
+  transform: translateY(-50%);
+  min-height: 36px;
+  margin-top: 0; /* cancels the top margin that every button inside a form gets */
+  padding: 0.25rem 0.7rem;
+  font-size: 0.85rem;
+  color: var(--accent);
+  background: transparent;
+  border: none;
+}
+
+.password-field__toggle:hover {
+  background: var(--accent-tint);
+}
